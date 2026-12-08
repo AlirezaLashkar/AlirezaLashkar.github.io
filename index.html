@@ -531,8 +531,7 @@
             <button type="button" class="filter-btn active" data-filter="bio-med" role="tab" aria-selected="true">Bioinformatics &amp; Medical AI <span class="tab-count">4</span></button>
             <button type="button" class="filter-btn" data-filter="vision-genai" role="tab" aria-selected="false">Vision &amp; GenAI <span class="tab-count">5</span></button>
             <button type="button" class="filter-btn" data-filter="llm-nlp" role="tab" aria-selected="false">LLMs &amp; NLP <span class="tab-count">4</span></button>
-            <button type="button" class="filter-btn" data-filter="clinical-ml" role="tab" aria-selected="false">Clinical ML &amp; Foundations <span class="tab-count">3</span></button>
-            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Algorithms <span class="tab-count">3</span></button>
+            <button type="button" class="filter-btn" data-filter="clinical-sw" role="tab" aria-selected="false">Clinical ML &amp; Software <span class="tab-count">3</span></button>
           </div>
         </div>
 
@@ -638,12 +637,12 @@
             </div>
             <h3 class="project-title">Underwater Object Detection (Faster R-CNN from Scratch)</h3>
             <p class="project-desc">
-              Two-stage object detection system for underwater imagery based on Faster R-CNN. Implements region proposal generation and bounding box regression completely from scratch without pretrained models.
+              Two-stage object detection system for underwater imagery based on Faster R-CNN. Implements GIoU anchor matching, custom bilinear ROI Align, and pure-PyTorch NMS from scratch without pretrained models.
             </p>
             <div class="project-tech">
-              <span>Python</span>
+              <span>PyTorch</span>
               <span>Faster R-CNN</span>
-              <span>RPN</span>
+              <span>GIoU / ROI Align</span>
               <span>From Scratch</span>
             </div>
             <div class="project-links">
@@ -656,22 +655,68 @@
 
           <article class="project-card reveal" data-category="vision-genai" hidden>
             <div class="project-top">
-              <span class="project-cat">Computer Vision · CNN</span>
-              <span class="project-stars">Sharif DL</span>
+              <span class="project-cat">Vision-Language · GenAI</span>
+              <span class="project-stars">Notebook</span>
             </div>
-            <h3 class="project-title">Emoji CNN &amp; Noisy CAPTCHA Segmentation</h3>
+            <h3 class="project-title">CLIP LoRA Adaptation, FAISS Retrieval &amp; Stable Diffusion Swap</h3>
             <p class="project-desc">
-              Custom CNN classifiers for facial expression emojis (<code>93.60%</code> test acc, <code>0.9343</code> macro F1) and a two-stage segmentation + digit reader evaluated on 500 unseen 5-digit noisy CAPTCHA sequences.
+              Domain-adapted CLIP on RESISC45 remote-sensing imagery (zero-shot <code>67.79% &rarr; 95.17%</code> Top-1), built a FAISS text-to-image retrieval gallery, and swapped the fine-tuned encoder into Stable Diffusion v1.5.
+            </p>
+            <div class="project-tech">
+              <span>CLIP + LoRA</span>
+              <span>FAISS</span>
+              <span>Stable Diffusion</span>
+              <span>95.17% Acc</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW5-SSL-CLIP-Diffusion-Editing/part2-clip-lora-retrieval-sd/P2_CLIP_LoRA_SD.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="vision-genai" hidden>
+            <div class="project-top">
+              <span class="project-cat">Diffusion Mechanics</span>
+              <span class="project-stars">Notebook</span>
+            </div>
+            <h3 class="project-title">Latent Diffusion Editing, InstructPix2Pix &amp; SD2 Inpainting</h3>
+            <p class="project-desc">
+              Dissected SD2.1 VAE compression (<code>48.00&times;</code>, <code>25.67 dB</code> PSNR), log-SNR schedules, ODE step &amp; CFG sweeps, CLIP embedding interpolation, iterative InstructPix2Pix editing, and 9-channel inpainting.
+            </p>
+            <div class="project-tech">
+              <span>Diffusers</span>
+              <span>CFG / Log-SNR</span>
+              <span>InstructPix2Pix</span>
+              <span>Inpainting</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW5-SSL-CLIP-Diffusion-Editing/part3-diffusion-editing/P3_Diffusion_Editing.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="vision-genai" hidden>
+            <div class="project-top">
+              <span class="project-cat">Generative Modeling</span>
+              <span class="project-stars">Notebook</span>
+            </div>
+            <h3 class="project-title">Denoising Diffusion (DDPM) &amp; Classifier-Free Guidance</h3>
+            <p class="project-desc">
+              Implemented forward/reverse diffusion Markov chains, U-Net noise prediction, and Classifier-Free Guidance (CFG) from scratch, achieving <code>FID = 0.3397</code> across 500 generated samples.
             </p>
             <div class="project-tech">
               <span>PyTorch</span>
-              <span>CNN</span>
-              <span>Segmentation</span>
-              <span>93.60% Acc</span>
+              <span>DDPM</span>
+              <span>U-Net</span>
+              <span>FID 0.34</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW2-CNN-Segmentation-RNN" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW4-Generative-Models-VAE-DDPM-VQVAE2/part2-ddpm-diffusion/P2_DDPM.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -679,66 +724,22 @@
 
           <article class="project-card reveal" data-category="vision-genai" hidden>
             <div class="project-top">
-              <span class="project-cat">Generative Vision</span>
-              <span class="project-stars">VAE · DDPM · VQ-VAE-2</span>
+              <span class="project-cat">Self-Supervised Vision</span>
+              <span class="project-stars">Notebook</span>
             </div>
-            <h3 class="project-title">CelebA-HQ VAEs, DDPM (CFG) &amp; VQ-VAE-2</h3>
+            <h3 class="project-title">SimCLR Contrastive Pretraining &amp; Linear-Eval Ablations</h3>
             <p class="project-desc">
-              Latent geometry &amp; generation across CelebA-HQ VAEs (<code>U-Net Skip</code>: <code>28.91</code> PSNR, <code>0.92</code> SSIM), DDPM with Classifier-Free Guidance (<code>FID = 0.34</code>), and hierarchical VQ-VAE-2 on Omniglot.
+              Built SimCLR (ResNet-18 + NT-Xent contrastive loss) on STL-10, reaching <code>62.30%</code> Top-1 / <code>97.33%</code> Top-5 linear evaluation vs. <code>28.00%</code> random initialization (<code>+34.30</code> pts) and color-jitter ablations.
             </p>
             <div class="project-tech">
-              <span>VAE / SE-Block</span>
-              <span>DDPM + CFG</span>
-              <span>VQ-VAE-2</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW4-Generative-Models-VAE-DDPM-VQVAE2" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="vision-genai" hidden>
-            <div class="project-top">
-              <span class="project-cat">SSL · VLM &amp; Diffusion</span>
-              <span class="project-stars">SimCLR · CLIP · SD2</span>
-            </div>
-            <h3 class="project-title">SimCLR, CLIP LoRA Retrieval &amp; Diffusion Editing</h3>
-            <p class="project-desc">
-              SimCLR on STL-10 (<code>62.30%</code> linear-eval vs <code>28.00%</code> random init), RESISC45 CLIP LoRA (<code>67.79% &rarr; 95.17%</code>) + FAISS + SD v1.5 swap, and SD2 InstructPix2Pix &amp; 9-channel inpainting.
-            </p>
-            <div class="project-tech">
+              <span>PyTorch</span>
               <span>SimCLR</span>
-              <span>CLIP + FAISS</span>
-              <span>InstructPix2Pix</span>
-              <span>SD2 Inpainting</span>
+              <span>NT-Xent</span>
+              <span>+34.3 pts</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW5-SSL-CLIP-Diffusion-Editing" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="vision-genai" hidden>
-            <div class="project-top">
-              <span class="project-cat">Computer Vision</span>
-              <span class="project-stars" title="GitHub stars">&#9733; 1 · Jupyter Notebook</span>
-            </div>
-            <h3 class="project-title">Geometric Shape Recognition with CNNs</h3>
-            <p class="project-desc">
-              Implemented TensorFlow/Keras convolutional neural network classifiers across 3-class (6,000 grayscale images) and 19-class multi-shape recognition benchmarks, achieving <strong>96.76% test accuracy</strong>.
-            </p>
-            <div class="project-tech">
-              <span>TensorFlow / Keras</span>
-              <span>CNN</span>
-              <span>96.76% Accuracy</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Shape-recognition-with-neural-network" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW5-SSL-CLIP-Diffusion-Editing/part1-simclr-ssl/P1_SimCLR.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -787,21 +788,22 @@
 
           <article class="project-card reveal" data-category="llm-nlp" hidden>
             <div class="project-top">
-              <span class="project-cat">LLMs · PEFT &amp; RAG</span>
-              <span class="project-stars">Sharif DL</span>
+              <span class="project-cat">LLM Reasoning</span>
+              <span class="project-stars">Notebook</span>
             </div>
-            <h3 class="project-title">QLoRA Transfer, GSM8K Reasoning &amp; FLAN-T5 RAG</h3>
+            <h3 class="project-title">GSM8K Inference-Time Reasoning &amp; Token Tradeoffs</h3>
             <p class="project-desc">
-              Cross-task QLoRA/LoRA adaptation (<code>0.597</code> mixed EM vs <code>0.393</code> base), 6-way GSM8K reasoning sweep (<code>9.38% &rarr; 51.56%</code> via Self-Consistency &amp; Refinement), and conversational FLAN-T5 RAG.
+              Evaluated 6 inference-time reasoning strategies on GSM8K (Direct, CoT, Few-shot, Self-Consistency <code>N=5</code>, Self-Refinement), boosting accuracy from <code>9.38%</code> to <code>51.56%</code> with latency–token Pareto curves.
             </p>
             <div class="project-tech">
-              <span>LoRA / QLoRA</span>
-              <span>CoT / Self-Consistency</span>
-              <span>FLAN-T5 RAG</span>
+              <span>Hugging Face</span>
+              <span>Self-Consistency</span>
+              <span>Self-Refinement</span>
+              <span>GSM8K</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW3-LLM-PEFT-Reasoning-RAG" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW3-LLM-PEFT-Reasoning-RAG/part2-inference-reasoning/inference_techniques.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -809,29 +811,28 @@
 
           <article class="project-card reveal" data-category="llm-nlp" hidden>
             <div class="project-top">
-              <span class="project-cat">Sequence NLP · RNN</span>
-              <span class="project-stars">Sharif DL</span>
+              <span class="project-cat">PEFT · LoRA / QLoRA</span>
+              <span class="project-stars">Notebook</span>
             </div>
-            <h3 class="project-title">IMDB Sentiment Analysis with RNN &amp; LSTM</h3>
+            <h3 class="project-title">QLoRA Cross-Task Adaptation Across Reasoning &amp; QA</h3>
             <p class="project-desc">
-              Implemented and benchmarked vanilla RNN vs. gated LSTM sequence classifiers on the IMDB movie review corpus, addressing vanishing gradients and reaching <strong>86.23% test accuracy</strong>.
+              Benchmarked specialized vs. general mixed QLoRA/LoRA adapters across GSM8K, CommonsenseQA, and AG News in a <code>3&times;5</code> transfer matrix, raising mean exact match from <code>0.393</code> (base) to <code>0.597</code>.
             </p>
             <div class="project-tech">
-              <span>PyTorch</span>
-              <span>RNN / LSTM</span>
-              <span>NLP</span>
-              <span>86.23% Acc</span>
+              <span>PEFT / QLoRA</span>
+              <span>LoRA</span>
+              <span>Cross-Task Eval</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW2-CNN-Segmentation-RNN/part3-rnn-lstm-sentiment" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
+              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/blob/main/HW3-LLM-PEFT-Reasoning-RAG/part1-peft-lora-qlora/dl-hw3-peft.ipynb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>Open Notebook</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </article>
 
-          <!-- Section 4: Clinical ML & Foundations (3) -->
-          <article class="project-card reveal" data-category="clinical-ml" hidden>
+          <!-- Section 4: Clinical ML & Software (3) -->
+          <article class="project-card reveal" data-category="clinical-sw" hidden>
             <div class="project-top">
               <span class="project-cat">Clinical ML</span>
               <span class="project-stars" title="GitHub stars">&#9733; 5 · Jupyter Notebook</span>
@@ -854,7 +855,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="clinical-ml" hidden>
+          <article class="project-card reveal" data-category="clinical-sw" hidden>
             <div class="project-top">
               <span class="project-cat">Clinical ML · Collaborative</span>
               <span class="project-stars">Jupyter Notebook</span>
@@ -876,31 +877,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="clinical-ml" hidden>
-            <div class="project-top">
-              <span class="project-cat">DL Foundations</span>
-              <span class="project-stars">NumPy · Optimizers</span>
-            </div>
-            <h3 class="project-title">Pure-NumPy MLP Framework &amp; First-Order Optimizers</h3>
-            <p class="project-desc">
-              Modular Multi-Layer Perceptron backprop framework built solely in NumPy (<code>8.88e-09</code> numerical gradient check) paired with from-scratch SGD, Momentum, AdaGrad, RMSProp, and Adam analyses.
-            </p>
-            <div class="project-tech">
-              <span>NumPy</span>
-              <span>Backprop</span>
-              <span>Adam / RMSProp</span>
-              <span>PyTorch</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026/tree/main/HW1-Foundations-MLP-Optimizers" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Section 5: Systems & Algorithms (3) -->
-          <article class="project-card reveal" data-category="systems" hidden>
+          <article class="project-card reveal" data-category="clinical-sw" hidden>
             <div class="project-top">
               <span class="project-cat">Industry Software</span>
               <span class="project-stars">Vorkan Co.</span>
@@ -917,50 +894,6 @@
             </div>
             <div class="project-links">
               <span class="project-note">Industry Deployment · Golestan Post</span>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="systems" hidden>
-            <div class="project-top">
-              <span class="project-cat">Data Structures</span>
-              <span class="project-stars" title="GitHub stars">&#9733; 2 · Python &amp; C#</span>
-            </div>
-            <h3 class="project-title">Max-Heap &amp; Binary Search Tree Suite</h3>
-            <p class="project-desc">
-              From-scratch implementations of Max-Heap (Python) and Binary Search Trees (C#), covering heap-sort, heap merging, k-th largest queries, heap-to-BST conversion, and full tree traversal operations.
-            </p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>C#</span>
-              <span>Algorithms</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/Max-Heap-and-BST-data-structure" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="systems" hidden>
-            <div class="project-top">
-              <span class="project-cat">Data Structures</span>
-              <span class="project-stars" title="GitHub stars">&#9733; 2 · C#</span>
-            </div>
-            <h3 class="project-title">Linked Lists, Queues &amp; Stack Balancer</h3>
-            <p class="project-desc">
-              Object-oriented C# implementations of singly and circular linked lists, queues, and stack-driven syntactic expression balancing validators.
-            </p>
-            <div class="project-tech">
-              <span>C#</span>
-              <span>Linked Lists</span>
-              <span>Stacks &amp; Queues</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/LINK-LIST" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
             </div>
           </article>
         </div>
