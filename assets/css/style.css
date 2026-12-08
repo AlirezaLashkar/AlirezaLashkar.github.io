@@ -468,6 +468,16 @@ code {
   font-weight: 500;
 }
 
+.portrait-badge a {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.portrait-badge a:hover {
+  color: #bae6fd;
+}
+
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

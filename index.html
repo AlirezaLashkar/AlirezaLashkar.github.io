@@ -137,16 +137,16 @@
             <strong>Sharif University of Technology</strong> (GPA: <code>17.96/20</code>; Exceptional Talents admit in both
             AI and Bioinformatics) and a 2nd-ranked B.Sc. <strong>Computer Engineering</strong> graduate
             (GPA: <code>18.25/20</code>). Currently serving as Graduate Researcher &amp; Executive Deputy at the
-            <strong>GenOptix Laboratory</strong>, my research focuses on statistically grounded ML for single-cell
+            <a href="https://sina.sharif.edu/~koohi/" target="_blank" rel="noopener noreferrer"><strong>GenOptix Laboratory</strong></a>, my research focuses on statistically grounded ML for single-cell
             genomics (scRNA-seq), medical vision foundation models (MedSAM), and local, document-grounded LLM pipelines —
             aiming toward a <strong>Ph.D. in Computational Biology and AI for Healthcare</strong>.
           </p>
 
           <div class="interest-tags" aria-label="Core research areas">
-            <span class="tag tag-accent">Single-Cell Genomics (scRNA-seq)</span>
-            <span class="tag tag-accent">Medical Vision (MedSAM)</span>
-            <span class="tag">Variance Partitioning &amp; Batch Robustness</span>
-            <span class="tag">Document-Grounded Local LLMs</span>
+            <span class="tag tag-accent">Bioinformatics &amp; Computational Genomics</span>
+            <span class="tag tag-accent">Medical Image Analysis &amp; Computer Vision</span>
+            <span class="tag">Statistical &amp; Trustworthy Machine Learning</span>
+            <span class="tag">Natural Language Processing &amp; Local LLMs</span>
           </div>
 
           <div class="hero-cta">
@@ -190,7 +190,7 @@
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
-              <span>Tehran, Iran · GenOptix Lab</span>
+              <span>Tehran, Iran · <a href="https://sina.sharif.edu/~koohi/" target="_blank" rel="noopener noreferrer">GenOptix Lab</a></span>
             </div>
           </div>
 
@@ -240,7 +240,7 @@
             </h3>
 
             <p class="research-affiliation">
-              <strong>GenOptix Laboratory</strong> · Sharif University of Technology<br />
+              <a href="https://sina.sharif.edu/~koohi/" target="_blank" rel="noopener noreferrer"><strong>GenOptix Laboratory</strong></a> · Sharif University of Technology<br />
               Supervised by <strong>Dr. Somayyeh Koohi</strong> (Sharif) &amp; co-supervised by <strong>Dr. Saeideh Akbari</strong> (Postdoctoral Researcher, Sweden)
             </p>
 
@@ -435,7 +435,7 @@
                 <div>
                   <span class="role-badge role-research">Research Leadership</span>
                   <h3 class="timeline-role">Graduate Researcher &amp; Executive Deputy</h3>
-                  <p class="timeline-org">GenOptix Laboratory (Dr. Somayyeh Koohi), Sharif University of Technology</p>
+                  <p class="timeline-org"><a href="https://sina.sharif.edu/~koohi/" target="_blank" rel="noopener noreferrer">GenOptix Laboratory</a> (Dr. Somayyeh Koohi), Sharif University of Technology</p>
                 </div>
                 <span class="date-label">Oct 2025 – Present</span>
               </div>
@@ -528,13 +528,127 @@
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
             <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
             <button type="button" class="filter-btn" data-filter="bio" role="tab" aria-selected="false">Bioinformatics</button>
-            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Medical</button>
-            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Algorithms &amp; Systems</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI, Vision &amp; Clinical</button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Algorithms</button>
           </div>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1 -->
+          <!-- Project 1: Thesis (Non-GitHub) -->
+          <article class="project-card reveal" data-category="bio">
+            <div class="project-top">
+              <span class="project-cat">Bioinformatics · Thesis</span>
+              <span class="project-stars">GenOptix Lab</span>
+            </div>
+            <h3 class="project-title">Batch-Robust scRNA-seq Representation via Low-Variance PCs</h3>
+            <p class="project-desc">
+              Evaluates bottom principal components on the GSE194122 bone marrow CITE-seq benchmark (90,261 cells) across five variance-partitioning frameworks (ANOVA &eta;&sup2;, partial R&sup2;, LMM, Shapley, dCor&sup2;/HSIC), reaching <code>dCor&sup2;: 3.00 &rarr; 0.29</code> and cross-batch <code>ROC-AUC ~0.81</code>.
+            </p>
+            <div class="project-tech">
+              <span>Scanpy</span>
+              <span>scRNA-seq</span>
+              <span>Variance Partitioning</span>
+              <span>Python / R</span>
+            </div>
+            <div class="project-links">
+              <a href="#research" class="project-link">
+                <span>Read Research Summary</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Medical Vision Manuscript (Non-GitHub) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Medical Vision · Manuscript</span>
+              <span class="project-stars">In Final Prep</span>
+            </div>
+            <h3 class="project-title">Dual-Encoder MedSAM &amp; MCU-TransNet Polyp Segmentation</h3>
+            <p class="project-desc">
+              Hybrid dual-encoder architecture fusing MedSAM with MobileNetV2, attention gates, CBAM, and an 8-head Transformer bottleneck with deep supervision on Kvasir-SEG and CVC-ClinicDB, building upon MCU-TransNet (<code>Dice = 0.9163</code>, <code>Jaccard = 0.8455</code>).
+            </p>
+            <div class="project-tech">
+              <span>PyTorch</span>
+              <span>MedSAM</span>
+              <span>CBAM</span>
+              <span>Transformer</span>
+            </div>
+            <div class="project-links">
+              <a href="#research" class="project-link">
+                <span>Read Research Summary</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Faculty Promotion LLM (Non-GitHub) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Local LLM &amp; NLP</span>
+              <span class="project-stars">Golestan Univ.</span>
+            </div>
+            <h3 class="project-title">Automated Faculty Promotion Evaluation &amp; Grounded QA</h3>
+            <p class="project-desc">
+              Intelligent evaluation and scoring system using locally hosted LLMs (Ollama), semantic search, and rule-based n8n workflows to parse regulatory PDFs/Word dossiers into structured JSON with human-review flagging.
+            </p>
+            <div class="project-tech">
+              <span>Ollama</span>
+              <span>Semantic Search</span>
+              <span>n8n</span>
+              <span>Python</span>
+            </div>
+            <div class="project-links">
+              <span class="project-note">Institutional Deployment · Informatics Unit</span>
+            </div>
+          </article>
+
+          <!-- Project 4: University Conversational Assistant (Non-GitHub) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Conversational AI</span>
+              <span class="project-stars">Golestan Univ.</span>
+            </div>
+            <h3 class="project-title">University Website AI Assistant (Llama 3 8B)</h3>
+            <p class="project-desc">
+              Designed, configured, and deployed a locally hosted conversational assistant powered by Python, Llama 3 (8B), and Ollama infrastructure to automate student access to university services.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Llama 3 (8B)</span>
+              <span>Ollama</span>
+              <span>Production</span>
+            </div>
+            <div class="project-links">
+              <span class="project-note">Institutional Deployment · Informatics Unit</span>
+            </div>
+          </article>
+
+          <!-- Project 5: DeepUnderwaterDetection (GitHub) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Computer Vision</span>
+              <span class="project-stars">Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title">Underwater Object Detection (Faster R-CNN from Scratch)</h3>
+            <p class="project-desc">
+              Two-stage object detection system for underwater imagery based on Faster R-CNN. Implements region proposal generation and bounding box regression completely from scratch without pretrained models.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Faster R-CNN</span>
+              <span>RPN</span>
+              <span>From Scratch</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/DeepUnderwaterDetection" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6: Ecoli Ori/Ter (GitHub) -->
           <article class="project-card reveal" data-category="bio">
             <div class="project-top">
               <span class="project-cat">Bioinformatics</span>
@@ -558,7 +672,7 @@
             </div>
           </article>
 
-          <!-- Project 2 -->
+          <!-- Project 7: Heart Disease (GitHub) -->
           <article class="project-card reveal" data-category="ai">
             <div class="project-top">
               <span class="project-cat">Clinical ML</span>
@@ -582,7 +696,30 @@
             </div>
           </article>
 
-          <!-- Project 3 -->
+          <!-- Project 8: Lung Cancer Predictor (Collaborative GitHub) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Clinical ML · Collaborative</span>
+              <span class="project-stars">Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title">Lung Cancer Risk Predictor</h3>
+            <p class="project-desc">
+              Collaborative clinical and behavioral ML project at Golestan University comparing multiple classification and ensemble methods for interpretable early lung cancer detection (up to 95% accuracy).
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Ensemble ML</span>
+              <span>Clinical Data</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/shivashamsshargh/lung-cancer-predictor" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View Collaborative Repo</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 9: Geometric Shape Recognition (GitHub) -->
           <article class="project-card reveal" data-category="ai">
             <div class="project-top">
               <span class="project-cat">Computer Vision</span>
@@ -605,28 +742,28 @@
             </div>
           </article>
 
-          <!-- Project 4 -->
-          <article class="project-card reveal" data-category="ai">
+          <!-- Project 10: Vorkan Logistics App (Non-GitHub) -->
+          <article class="project-card reveal" data-category="systems">
             <div class="project-top">
-              <span class="project-cat">Local LLM &amp; NLP</span>
-              <span class="project-stars">Golestan University</span>
+              <span class="project-cat">Industry Software</span>
+              <span class="project-stars">Vorkan Co.</span>
             </div>
-            <h3 class="project-title">Document-Grounded Faculty Evaluation &amp; Campus Assistant</h3>
+            <h3 class="project-title">Parcel Tracking &amp; Logistics Desktop Suite</h3>
             <p class="project-desc">
-              Production institutional pipelines powered by locally hosted LLMs (Ollama / Llama 3 8B), semantic search, and rule-based n8n workflows converting regulatory PDFs/Word dossiers into structured JSON with human-review flagging.
+              Windows desktop application built with C# and ASP.NET for the Golestan Provincial Post Company to streamline parcel tracking and high-volume logistics workflows.
             </p>
             <div class="project-tech">
-              <span>Ollama</span>
-              <span>Llama 3 (8B)</span>
-              <span>n8n</span>
-              <span>Grounded QA</span>
+              <span>C#</span>
+              <span>ASP.NET</span>
+              <span>Windows Desktop</span>
+              <span>Logistics</span>
             </div>
             <div class="project-links">
-              <span class="project-note">Institutional Deployment</span>
+              <span class="project-note">Industry Deployment · Golestan Post</span>
             </div>
           </article>
 
-          <!-- Project 5 -->
+          <!-- Project 11: Max-Heap & BST (GitHub) -->
           <article class="project-card reveal" data-category="systems">
             <div class="project-top">
               <span class="project-cat">Data Structures</span>
@@ -649,7 +786,7 @@
             </div>
           </article>
 
-          <!-- Project 6 -->
+          <!-- Project 12: LINK-LIST (GitHub) -->
           <article class="project-card reveal" data-category="systems">
             <div class="project-top">
               <span class="project-cat">Data Structures</span>
