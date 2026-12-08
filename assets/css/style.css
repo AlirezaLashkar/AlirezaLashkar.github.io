@@ -884,16 +884,37 @@ code {
 }
 
 .filter-btn {
-  padding: 0.42rem 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.46rem 0.9rem;
   border: none;
   border-radius: 6px;
   background: transparent;
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   font-weight: 500;
   cursor: pointer;
   transition: background-color var(--transition), color var(--transition);
+}
+
+.tab-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.08rem 0.42rem;
+  border-radius: 999px;
+  background: var(--bg-alt);
+  color: var(--text-soft);
+}
+
+.filter-btn.active .tab-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: inherit;
+}
+
+[data-theme='dark'] .filter-btn.active .tab-count {
+  background: rgba(8, 47, 73, 0.18);
 }
 
 .filter-btn:hover {

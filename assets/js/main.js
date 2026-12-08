@@ -92,8 +92,9 @@
 
       projectCards.forEach(function (card) {
         const cat = card.getAttribute('data-category');
-        if (filter === 'all' || cat === filter) {
+        if (cat === filter) {
           card.removeAttribute('hidden');
+          card.classList.add('is-visible');
         } else {
           card.setAttribute('hidden', '');
         }

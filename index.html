@@ -198,26 +198,22 @@
 
           <div class="metrics-grid">
             <div class="metric-item">
-              <span class="metric-value metric-text">Exec. Deputy</span>
-              <span class="metric-label">GenOptix Lab · Sharif</span>
+              <span class="metric-value">17.96<span class="metric-denom">/20</span></span>
+              <span class="metric-label">M.Sc. GPA · Sharif</span>
             </div>
             <div class="metric-item">
-              <span class="metric-value metric-text">Dual Talent</span>
-              <span class="metric-label">Sharif AI &amp; Bio Admit</span>
+              <span class="metric-value">18.25<span class="metric-denom">/20</span></span>
+              <span class="metric-label">B.Sc. Rank 2 / 44</span>
             </div>
             <div class="metric-item">
-              <span class="metric-value metric-text">Ph.D. Track</span>
-              <span class="metric-label">CompBio &amp; Medical AI</span>
+              <span class="metric-value">15th</span>
+              <span class="metric-label">ICPC Sharif (2024)</span>
             </div>
             <div class="metric-item">
-              <span class="metric-value metric-text">Code &times; Bio</span>
-              <span class="metric-label">Models, Cells &amp; Tea</span>
+              <span class="metric-value metric-text">Dual Offer</span>
+              <span class="metric-label">Sharif AI &amp; Bio (1,500+)</span>
             </div>
           </div>
-          <p class="profile-motto">
-            <span class="motto-prompt" aria-hidden="true">&gt;</span>
-            Turning noisy cells, clinical scans &amp; PDFs into verifiable intelligence.
-          </p>
         </aside>
       </div>
     </section>
@@ -531,17 +527,17 @@
             <h2 class="section-title">Selected Projects</h2>
           </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button type="button" class="filter-btn" data-filter="bio" role="tab" aria-selected="false">Bioinformatics</button>
-            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI, Vision &amp; Clinical</button>
-            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Algorithms</button>
+          <div class="filter-bar" role="tablist" aria-label="Project sections">
+            <button type="button" class="filter-btn active" data-filter="bio-med" role="tab" aria-selected="true">Bioinformatics &amp; Medical AI <span class="tab-count">3</span></button>
+            <button type="button" class="filter-btn" data-filter="vision-ml" role="tab" aria-selected="false">Vision &amp; Clinical ML <span class="tab-count">4</span></button>
+            <button type="button" class="filter-btn" data-filter="llm-nlp" role="tab" aria-selected="false">LLMs &amp; NLP <span class="tab-count">2</span></button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Software &amp; Algorithms <span class="tab-count">3</span></button>
           </div>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: Thesis (Non-GitHub) -->
-          <article class="project-card reveal" data-category="bio">
+          <!-- Section 1: Bioinformatics & Medical AI (3) -->
+          <article class="project-card reveal" data-category="bio-med">
             <div class="project-top">
               <span class="project-cat">Bioinformatics · Thesis</span>
               <span class="project-stars">GenOptix Lab</span>
@@ -564,8 +560,7 @@
             </div>
           </article>
 
-          <!-- Project 2: Medical Vision Manuscript (Non-GitHub) -->
-          <article class="project-card reveal" data-category="ai">
+          <article class="project-card reveal" data-category="bio-med">
             <div class="project-top">
               <span class="project-cat">Medical Vision · Manuscript</span>
               <span class="project-stars">In Final Prep</span>
@@ -588,74 +583,7 @@
             </div>
           </article>
 
-          <!-- Project 3: Faculty Promotion LLM (Non-GitHub) -->
-          <article class="project-card reveal" data-category="ai">
-            <div class="project-top">
-              <span class="project-cat">Local LLM &amp; NLP</span>
-              <span class="project-stars">Golestan Univ.</span>
-            </div>
-            <h3 class="project-title">Automated Faculty Promotion Evaluation &amp; Grounded QA</h3>
-            <p class="project-desc">
-              Intelligent evaluation and scoring system using locally hosted LLMs (Ollama), semantic search, and rule-based n8n workflows to parse regulatory PDFs/Word dossiers into structured JSON with human-review flagging.
-            </p>
-            <div class="project-tech">
-              <span>Ollama</span>
-              <span>Semantic Search</span>
-              <span>n8n</span>
-              <span>Python</span>
-            </div>
-            <div class="project-links">
-              <span class="project-note">Institutional Deployment · Informatics Unit</span>
-            </div>
-          </article>
-
-          <!-- Project 4: University Conversational Assistant (Non-GitHub) -->
-          <article class="project-card reveal" data-category="ai">
-            <div class="project-top">
-              <span class="project-cat">Conversational AI</span>
-              <span class="project-stars">Golestan Univ.</span>
-            </div>
-            <h3 class="project-title">University Website AI Assistant (Llama 3 8B)</h3>
-            <p class="project-desc">
-              Designed, configured, and deployed a locally hosted conversational assistant powered by Python, Llama 3 (8B), and Ollama infrastructure to automate student access to university services.
-            </p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Llama 3 (8B)</span>
-              <span>Ollama</span>
-              <span>Production</span>
-            </div>
-            <div class="project-links">
-              <span class="project-note">Institutional Deployment · Informatics Unit</span>
-            </div>
-          </article>
-
-          <!-- Project 5: DeepUnderwaterDetection (GitHub) -->
-          <article class="project-card reveal" data-category="ai">
-            <div class="project-top">
-              <span class="project-cat">Computer Vision</span>
-              <span class="project-stars">Jupyter Notebook</span>
-            </div>
-            <h3 class="project-title">Underwater Object Detection (Faster R-CNN from Scratch)</h3>
-            <p class="project-desc">
-              Two-stage object detection system for underwater imagery based on Faster R-CNN. Implements region proposal generation and bounding box regression completely from scratch without pretrained models.
-            </p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Faster R-CNN</span>
-              <span>RPN</span>
-              <span>From Scratch</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/AlirezaLashkar/DeepUnderwaterDetection" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>View on GitHub</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 6: Ecoli Ori/Ter (GitHub) -->
-          <article class="project-card reveal" data-category="bio">
+          <article class="project-card reveal" data-category="bio-med">
             <div class="project-top">
               <span class="project-cat">Bioinformatics</span>
               <span class="project-stars" title="GitHub stars">&#9733; 3 · Jupyter Notebook</span>
@@ -678,8 +606,31 @@
             </div>
           </article>
 
-          <!-- Project 7: Heart Disease (GitHub) -->
-          <article class="project-card reveal" data-category="ai">
+          <!-- Section 2: Vision & Clinical ML (4) -->
+          <article class="project-card reveal" data-category="vision-ml" hidden>
+            <div class="project-top">
+              <span class="project-cat">Computer Vision</span>
+              <span class="project-stars">Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title">Underwater Object Detection (Faster R-CNN from Scratch)</h3>
+            <p class="project-desc">
+              Two-stage object detection system for underwater imagery based on Faster R-CNN. Implements region proposal generation and bounding box regression completely from scratch without pretrained models.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Faster R-CNN</span>
+              <span>RPN</span>
+              <span>From Scratch</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/DeepUnderwaterDetection" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="vision-ml" hidden>
             <div class="project-top">
               <span class="project-cat">Clinical ML</span>
               <span class="project-stars" title="GitHub stars">&#9733; 5 · Jupyter Notebook</span>
@@ -702,8 +653,7 @@
             </div>
           </article>
 
-          <!-- Project 8: Lung Cancer Predictor (Collaborative GitHub) -->
-          <article class="project-card reveal" data-category="ai">
+          <article class="project-card reveal" data-category="vision-ml" hidden>
             <div class="project-top">
               <span class="project-cat">Clinical ML · Collaborative</span>
               <span class="project-stars">Jupyter Notebook</span>
@@ -725,8 +675,7 @@
             </div>
           </article>
 
-          <!-- Project 9: Geometric Shape Recognition (GitHub) -->
-          <article class="project-card reveal" data-category="ai">
+          <article class="project-card reveal" data-category="vision-ml" hidden>
             <div class="project-top">
               <span class="project-cat">Computer Vision</span>
               <span class="project-stars" title="GitHub stars">&#9733; 1 · Jupyter Notebook</span>
@@ -748,8 +697,49 @@
             </div>
           </article>
 
-          <!-- Project 10: Vorkan Logistics App (Non-GitHub) -->
-          <article class="project-card reveal" data-category="systems">
+          <!-- Section 3: LLMs & NLP (2) -->
+          <article class="project-card reveal" data-category="llm-nlp" hidden>
+            <div class="project-top">
+              <span class="project-cat">Local LLM &amp; NLP</span>
+              <span class="project-stars">Golestan Univ.</span>
+            </div>
+            <h3 class="project-title">Automated Faculty Promotion Evaluation &amp; Grounded QA</h3>
+            <p class="project-desc">
+              Intelligent evaluation and scoring system using locally hosted LLMs (Ollama), semantic search, and rule-based n8n workflows to parse regulatory PDFs/Word dossiers into structured JSON with human-review flagging.
+            </p>
+            <div class="project-tech">
+              <span>Ollama</span>
+              <span>Semantic Search</span>
+              <span>n8n</span>
+              <span>Python</span>
+            </div>
+            <div class="project-links">
+              <span class="project-note">Institutional Deployment · Informatics Unit</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="llm-nlp" hidden>
+            <div class="project-top">
+              <span class="project-cat">Conversational AI</span>
+              <span class="project-stars">Golestan Univ.</span>
+            </div>
+            <h3 class="project-title">University Website AI Assistant (Llama 3 8B)</h3>
+            <p class="project-desc">
+              Designed, configured, and deployed a locally hosted conversational assistant powered by Python, Llama 3 (8B), and Ollama infrastructure to automate student access to university services.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Llama 3 (8B)</span>
+              <span>Ollama</span>
+              <span>Production</span>
+            </div>
+            <div class="project-links">
+              <span class="project-note">Institutional Deployment · Informatics Unit</span>
+            </div>
+          </article>
+
+          <!-- Section 4: Software & Algorithms (3) -->
+          <article class="project-card reveal" data-category="systems" hidden>
             <div class="project-top">
               <span class="project-cat">Industry Software</span>
               <span class="project-stars">Vorkan Co.</span>
@@ -769,8 +759,7 @@
             </div>
           </article>
 
-          <!-- Project 11: Max-Heap & BST (GitHub) -->
-          <article class="project-card reveal" data-category="systems">
+          <article class="project-card reveal" data-category="systems" hidden>
             <div class="project-top">
               <span class="project-cat">Data Structures</span>
               <span class="project-stars" title="GitHub stars">&#9733; 2 · Python &amp; C#</span>
@@ -792,8 +781,7 @@
             </div>
           </article>
 
-          <!-- Project 12: LINK-LIST (GitHub) -->
-          <article class="project-card reveal" data-category="systems">
+          <article class="project-card reveal" data-category="systems" hidden>
             <div class="project-top">
               <span class="project-cat">Data Structures</span>
               <span class="project-stars" title="GitHub stars">&#9733; 2 · C#</span>
