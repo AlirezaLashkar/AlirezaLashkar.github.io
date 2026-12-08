@@ -3,7 +3,6 @@
 
   const root = document.documentElement;
   const themeToggle = document.getElementById('theme-toggle');
-  const printBtn = document.getElementById('print-cv-btn');
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileDrawer = document.getElementById('mobile-drawer');
   const toast = document.getElementById('toast');
@@ -32,13 +31,6 @@
       try {
         localStorage.setItem('al-theme', next);
       } catch (e) {}
-    });
-  }
-
-  // Print / Save CV
-  if (printBtn) {
-    printBtn.addEventListener('click', function () {
-      window.print();
     });
   }
 
