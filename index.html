@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alireza Lashkarbolooki — Bioinformatics &amp; AI Researcher</title>
+  <meta name="description" content="Academic portfolio of Alireza Lashkarbolooki, M.Sc. candidate in Bioinformatics at Sharif University of Technology. Research in single-cell genomics (scRNA-seq), medical vision foundation models (MedSAM), and document-grounded LLMs." />
+  <meta name="keywords" content="Alireza Lashkarbolooki, Bioinformatics, Sharif University of Technology, Single-Cell Genomics, scRNA-seq, MedSAM, Medical Image Segmentation, Machine Learning, Computational Biology, PhD Applicant" />
+  <meta name="author" content="Alireza Lashkarbolooki" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alireza Lashkarbolooki — Bioinformatics &amp; AI Researcher" />
+  <meta property="og:description" content="M.Sc. in Bioinformatics at Sharif University of Technology. Statistically grounded ML for single-cell genomics, medical vision (MedSAM), and local LLM pipelines." />
+  <meta property="og:url" content="https://alirezalashkar.github.io/" />
+  <meta property="og:image" content="https://alirezalashkar.github.io/assets/img/profile.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('al-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#about" class="brand" aria-label="Alireza Lashkarbolooki Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="16" fill="currentColor" fill-opacity="0.1"/>
+            <path d="M18 16C26 22 38 22 46 16M18 48C26 42 38 42 46 48M22 22V42M42 22V42" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+            <circle cx="22" cy="22" r="4" fill="currentColor"/>
+            <circle cx="42" cy="42" r="4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Alireza Lashkarbolooki</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#honors" class="nav-link">Honors &amp; Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="print-cv-btn" title="Print / Save Academic CV" aria-label="Print or Save Academic CV">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-label-sm">CV / Print</span>
+        </button>
+
+        <button type="button" class="btn-icon" id="theme-toggle" title="Toggle light/dark theme" aria-label="Toggle color theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn-icon mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#research" class="mobile-nav-link">Research &amp; Manuscripts</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#experience" class="mobile-nav-link">Experience &amp; Teaching</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#honors" class="mobile-nav-link">Honors &amp; Skills</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / About Section -->
+    <section class="hero-section" id="about">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>M.Sc. in Bioinformatics · Sharif University of Technology</span>
+          </div>
+
+          <h1 class="hero-title">
+            Alireza Lashkarbolooki
+          </h1>
+
+          <p class="hero-subtitle">
+            Computational Biology, Medical Vision &amp; Statistically Grounded Machine Learning
+          </p>
+
+          <p class="hero-bio">
+            I am an M.Sc. student in <strong>Bioinformatics</strong> (Department of Computer Engineering) at
+            <strong>Sharif University of Technology</strong> (GPA: <code>17.96/20</code>; Exceptional Talents admit in both
+            AI and Bioinformatics) and a 2nd-ranked B.Sc. <strong>Computer Engineering</strong> graduate
+            (GPA: <code>18.25/20</code>). Currently serving as Graduate Researcher &amp; Executive Deputy at the
+            <strong>GenOptix Laboratory</strong>, my research focuses on statistically grounded ML for single-cell
+            genomics (scRNA-seq), medical vision foundation models (MedSAM), and local, document-grounded LLM pipelines —
+            aiming toward a <strong>Ph.D. in Computational Biology and AI for Healthcare</strong>.
+          </p>
+
+          <div class="interest-tags" aria-label="Core research areas">
+            <span class="tag tag-accent">Single-Cell Genomics (scRNA-seq)</span>
+            <span class="tag tag-accent">Medical Vision (MedSAM)</span>
+            <span class="tag">Variance Partitioning &amp; Batch Robustness</span>
+            <span class="tag">Document-Grounded Local LLMs</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="mailto:alireza.lashkarbolooki.99@sharif.edu" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Sharif Email</span>
+            </a>
+
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="alireza.lashkarbolooki.99@sharif.edu" title="Copy Sharif email address">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a href="https://github.com/AlirezaLashkar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/alireza-lashkarbolooki" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-profile-card" aria-label="Profile snapshot and academic highlights">
+          <div class="portrait-frame">
+            <img src="assets/img/profile.jpg" alt="Portrait of Alireza Lashkarbolooki" class="portrait-img" width="400" height="400" />
+            <div class="portrait-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Tehran, Iran · GenOptix Lab</span>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <span class="metric-value">17.96<span class="metric-denom">/20</span></span>
+              <span class="metric-label">M.Sc. GPA · Sharif</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">18.25<span class="metric-denom">/20</span></span>
+              <span class="metric-label">B.Sc. Rank 2 / 44</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">15th</span>
+              <span class="metric-label">ICPC Sharif (2024)</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">90,261</span>
+              <span class="metric-label">Cells · CITE-seq Study</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Research & Manuscripts Section -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Research &amp; Manuscripts</span>
+          <h2 class="section-title">Primary Research Directions</h2>
+          <p class="section-subtitle">
+            Bridging statistical rigor in high-dimensional biological data with foundation-model engineering for clinical imaging.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <!-- Research 1: Single-Cell Genomics -->
+          <article class="research-card reveal">
+            <div class="research-meta-row">
+              <span class="badge badge-bio">M.Sc. Thesis &amp; Lab Research</span>
+              <span class="date-label">Oct 2025 – Present</span>
+            </div>
+
+            <h3 class="research-title">
+              Evaluating Low-Variance Principal Components for Batch-Robust scRNA-seq Representation &amp; Cell-Type Verification
+            </h3>
+
+            <p class="research-affiliation">
+              <strong>GenOptix Laboratory</strong> · Sharif University of Technology<br />
+              Supervised by <strong>Dr. Somayyeh Koohi</strong> (Sharif) &amp; co-supervised by <strong>Dr. Saeideh Akbari</strong> (Postdoctoral Researcher, Sweden)
+            </p>
+
+            <ul class="research-bullets">
+              <li>
+                Investigated whether low-variance (bottom) principal components in single-cell RNA-seq isolate invariant biological constraints while mitigating batch and donor effects on the <strong>GSE194122</strong> bone marrow CITE-seq benchmark (<strong>90,261 cells</strong>).
+              </li>
+              <li>
+                Decomposed batch vs. biological variance across five complementary statistical frameworks — <strong>ANOVA (&eta;&sup2;)</strong>, <strong>partial R&sup2; regression</strong>, <strong>Linear Mixed-Effects Models</strong>, <strong>Shapley/Commonality variance partitioning</strong>, and <strong>non-linear dependence</strong> (unbiased dCor&sup2;, normalized HSIC).
+              </li>
+              <li>
+                Demonstrated sharp technical-to-biological drops (<code>dCor&sup2;: 3.00 &rarr; 0.29</code>) and stable cross-batch <code>ROC-AUC (~0.81</code> across 10 random batch draws), while diagnosing false-positive failure modes in closely related immune lineages (<strong>CD8+ T</strong> and <strong>NK cells</strong>).
+              </li>
+              <li>
+                Serve as <strong>Executive Deputy</strong> of Dr. Koohi&rsquo;s laboratory, coordinating lab operations, research communications, and web infrastructure.
+              </li>
+            </ul>
+
+            <div class="kpi-strip">
+              <div class="kpi-chip">
+                <span class="kpi-key">Benchmark</span>
+                <span class="kpi-val">GSE194122 (90,261 cells)</span>
+              </div>
+              <div class="kpi-chip">
+                <span class="kpi-key">dCor&sup2; Shift</span>
+                <span class="kpi-val">3.00 &rarr; 0.29</span>
+              </div>
+              <div class="kpi-chip">
+                <span class="kpi-key">Cross-Batch AUC</span>
+                <span class="kpi-val">~0.81 (10 draws)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Research 2: Medical Vision -->
+          <article class="research-card reveal">
+            <div class="research-meta-row">
+              <span class="badge badge-vision">Manuscript in Final Preparation</span>
+              <span class="date-label">2025 – Present</span>
+            </div>
+
+            <h3 class="research-title">
+              Hybrid Dual-Encoder Prompt Refinement with MedSAM for Real-Time Polyp Segmentation
+            </h3>
+
+            <p class="research-affiliation">
+              Collaboration with <strong>Dr. Majid Ziaratban</strong> &amp; <strong>Dr. Fatemeh Bagheri</strong> (Postdoctoral Fellow, Saint Mary&rsquo;s University, Canada)
+            </p>
+
+            <ul class="research-bullets">
+              <li>
+                Finalizing a research manuscript (planned for submission in the coming weeks) on automated polyp segmentation across <strong>Kvasir-SEG</strong> and <strong>CVC-ClinicDB</strong> clinical benchmarks.
+              </li>
+              <li>
+                Designed a hybrid dual-encoder architecture fusing a <strong>MedSAM</strong> image encoder with a lightweight <strong>MobileNetV2</strong> backbone, <strong>attention gates</strong>, <strong>CBAM</strong> modules, and an <strong>8-head Transformer bottleneck</strong> with deep supervision to generate refined prompts for MedSAM.
+              </li>
+              <li>
+                Built upon the earlier <strong>MCU-TransNet</strong> architecture (<code>MobileNetV2 + CBAM + Transformer + U-Net</code>), achieving <code>Dice = 0.9163</code> and <code>Jaccard = 0.8455</code> on Kvasir-SEG while preserving real-time clinical efficiency.
+              </li>
+            </ul>
+
+            <div class="kpi-strip">
+              <div class="kpi-chip">
+                <span class="kpi-key">Kvasir-SEG Dice</span>
+                <span class="kpi-val">0.9163</span>
+              </div>
+              <div class="kpi-chip">
+                <span class="kpi-key">Kvasir-SEG Jaccard</span>
+                <span class="kpi-val">0.8455</span>
+              </div>
+              <div class="kpi-chip">
+                <span class="kpi-key">Backbone</span>
+                <span class="kpi-val">MedSAM + MobileNetV2</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div>
+                <span class="edu-degree">M.Sc. in Bioinformatics</span>
+                <h3 class="edu-school">Sharif University of Technology</h3>
+                <p class="edu-dept">Department of Computer Engineering · Tehran, Iran</p>
+              </div>
+              <div class="edu-side">
+                <span class="date-label">Sep 2025 – Present</span>
+                <span class="gpa-pill">GPA: 17.96 / 20</span>
+              </div>
+            </div>
+            <ul class="edu-details">
+              <li>Admitted via the competitive <strong>Exceptional Talents Track</strong> — received simultaneous offers in both <strong>Artificial Intelligence</strong> and <strong>Bioinformatics</strong> out of 1,500+ applicants.</li>
+              <li><strong>Thesis:</strong> <em>Evaluating Low-Variance Principal Components for Batch-Robust scRNA-seq Representation &amp; Cell-Type Verification</em>.</li>
+            </ul>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div>
+                <span class="edu-degree">B.Sc. in Computer Engineering</span>
+                <h3 class="edu-school">Golestan University</h3>
+                <p class="edu-dept">Department of Computer Engineering · Gorgan, Iran</p>
+              </div>
+              <div class="edu-side">
+                <span class="date-label">Sep 2021 – Jul 2025</span>
+                <span class="gpa-pill">GPA: 18.25 / 20</span>
+              </div>
+            </div>
+            <ul class="edu-details">
+              <li>Ranked <strong>2nd out of 44 students (Top 5%)</strong>.</li>
+              <li>Active member of the Scientific Association of Computer Engineering (2022–2025), organizing AI/programming workshops, seminars, and contests.</li>
+            </ul>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div>
+                <span class="edu-degree">High School Diploma in Mathematics &amp; Physics</span>
+                <h3 class="edu-school">Mosallanejad Exceptional High School</h3>
+                <p class="edu-dept">Gorgan, Iran</p>
+              </div>
+              <div class="edu-side">
+                <span class="date-label">Sep 2018 – Jul 2021</span>
+                <span class="gpa-pill">GPA: 19.27 / 20</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional & Teaching Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Appointments &amp; Engineering</span>
+          <h2 class="section-title">Professional &amp; Teaching Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-teaching">Teaching · Graduate</span>
+                  <h3 class="timeline-role">Graduate Teaching Assistant — Introduction to Bioinformatics</h3>
+                  <p class="timeline-org">Sharif University of Technology · Tehran, Iran</p>
+                </div>
+                <span class="date-label">Oct 2026 – Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Mentoring <strong>16 graduate students</strong> on their final bioinformatics research projects.</li>
+                <li>Authoring midterm and final course examinations.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-ai">AI &amp; NLP Engineering</span>
+                  <h3 class="timeline-role">AI &amp; NLP Engineer (Commissioned Research Collaborator)</h3>
+                  <p class="timeline-org">Informatics Unit, Golestan University</p>
+                </div>
+                <span class="date-label">Jun 2026 – Mar 2027</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Engineered an intelligent system for automated evaluation and scoring of academic faculty promotion applications using locally hosted LLMs (<strong>Ollama</strong>), semantic search, and rule-based <strong>n8n</strong> workflows.</li>
+                <li>Built Python pipelines converting regulatory PDFs into machine-readable JSON, extracting scholarly activities from PDF/Word dossiers, providing document-grounded QA, and flagging ambiguous cases for human review.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-research">Research Leadership</span>
+                  <h3 class="timeline-role">Graduate Researcher &amp; Executive Deputy</h3>
+                  <p class="timeline-org">GenOptix Laboratory (Dr. Somayyeh Koohi), Sharif University of Technology</p>
+                </div>
+                <span class="date-label">Oct 2025 – Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Leading scRNA-seq low-variance PCA robustness experiments alongside coordinating laboratory operations, research communications, and web infrastructure.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-ai">AI &amp; NLP Engineering</span>
+                  <h3 class="timeline-role">AI &amp; NLP Engineer (Junior Developer)</h3>
+                  <p class="timeline-org">Informatics Unit, Golestan University</p>
+                </div>
+                <span class="date-label">Jun 2024 – Jun 2025</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Designed, deployed, and configured an AI conversational assistant for the university website using Python, <strong>Llama 3 (8B)</strong>, and local <strong>Ollama</strong> infrastructure, automating student access to university services.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-teaching">Teaching · Undergraduate</span>
+                  <h3 class="timeline-role">Undergraduate Teaching Assistant</h3>
+                  <p class="timeline-org">Department of Computer Engineering, Golestan University</p>
+                </div>
+                <span class="date-label">Sep 2022 – Jul 2025</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Assisted in Computer Programming, Data Structures, Algorithm Design, Computer Architecture, and Logic Circuits; supervised lab sessions and mentored students in Python and C++.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-teaching">Instruction</span>
+                  <h3 class="timeline-role">Programming &amp; AI Instructor</h3>
+                  <p class="timeline-org">Robotics Institute &amp; Private Tutoring · Gorgan</p>
+                </div>
+                <span class="date-label">Jun 2022 – Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Delivered courses on Python, C++, C#, machine learning, and neural networks; mentored students on applied AI and image processing projects.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="role-badge role-industry">Software Engineering</span>
+                  <h3 class="timeline-role">Software Developer Intern</h3>
+                  <p class="timeline-org">Vorkan Knowledge-Based Company · Gorgan</p>
+                </div>
+                <span class="date-label">Jul 2022 – Sep 2022</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Developed a C# / ASP.NET Windows desktop application for the Golestan Provincial Post Company to streamline parcel tracking and high-volume logistics workflows.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow">Open Source &amp; Applied Systems</span>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="bio" role="tab" aria-selected="false">Bioinformatics</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Medical</button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Algorithms &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="bio">
+            <div class="project-top">
+              <span class="project-cat">Bioinformatics</span>
+              <span class="project-stars" title="GitHub stars">&#9733; 3 · Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title"><em>E. coli</em> K-12 Ori &amp; Ter Detection</h3>
+            <p class="project-desc">
+              Detects the replication origin (<em>Ori</em>) and terminus (<em>Ter</em>) in the <em>Escherichia coli</em> K-12 MG1655 genome using GC/AT skew, cumulative nucleotide densities, and compositional ratios, benchmarked against NCBI and EcoCyc annotations.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Genomics</span>
+              <span>GC/AT Skew</span>
+              <span>NCBI / EcoCyc</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/Ecoli_OriTer_Analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Clinical ML</span>
+              <span class="project-stars" title="GitHub stars">&#9733; 5 · Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title">Heart Disease Risk Prediction Pipeline</h3>
+            <p class="project-desc">
+              End-to-end clinical data mining and ML pipeline (preprocessing, feature selection, validation) across 8,763 cardiovascular patient records and 26 demographic, health, and lifestyle attributes.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Scikit-learn</span>
+              <span>Feature Selection</span>
+              <span>Clinical Data</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/HeartDiseaseDataAnalysis" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Computer Vision</span>
+              <span class="project-stars" title="GitHub stars">&#9733; 1 · Jupyter Notebook</span>
+            </div>
+            <h3 class="project-title">Geometric Shape Recognition with CNNs</h3>
+            <p class="project-desc">
+              Implemented TensorFlow/Keras convolutional neural network classifiers across 3-class (6,000 grayscale images) and 19-class multi-shape recognition benchmarks, achieving <strong>96.76% test accuracy</strong>.
+            </p>
+            <div class="project-tech">
+              <span>TensorFlow / Keras</span>
+              <span>CNN</span>
+              <span>96.76% Accuracy</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/Shape-recognition-with-neural-network" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Local LLM &amp; NLP</span>
+              <span class="project-stars">Golestan University</span>
+            </div>
+            <h3 class="project-title">Document-Grounded Faculty Evaluation &amp; Campus Assistant</h3>
+            <p class="project-desc">
+              Production institutional pipelines powered by locally hosted LLMs (Ollama / Llama 3 8B), semantic search, and rule-based n8n workflows converting regulatory PDFs/Word dossiers into structured JSON with human-review flagging.
+            </p>
+            <div class="project-tech">
+              <span>Ollama</span>
+              <span>Llama 3 (8B)</span>
+              <span>n8n</span>
+              <span>Grounded QA</span>
+            </div>
+            <div class="project-links">
+              <span class="project-note">Institutional Deployment</span>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-cat">Data Structures</span>
+              <span class="project-stars" title="GitHub stars">&#9733; 2 · Python &amp; C#</span>
+            </div>
+            <h3 class="project-title">Max-Heap &amp; Binary Search Tree Suite</h3>
+            <p class="project-desc">
+              From-scratch implementations of Max-Heap (Python) and Binary Search Trees (C#), covering heap-sort, heap merging, k-th largest queries, heap-to-BST conversion, and full tree traversal operations.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>C#</span>
+              <span>Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/Max-Heap-and-BST-data-structure" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-cat">Data Structures</span>
+              <span class="project-stars" title="GitHub stars">&#9733; 2 · C#</span>
+            </div>
+            <h3 class="project-title">Linked Lists, Queues &amp; Stack Balancer</h3>
+            <p class="project-desc">
+              Object-oriented C# implementations of singly and circular linked lists, queues, and stack-driven syntactic expression balancing validators.
+            </p>
+            <div class="project-tech">
+              <span>C#</span>
+              <span>Linked Lists</span>
+              <span>Stacks &amp; Queues</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AlirezaLashkar/LINK-LIST" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honors, Awards & Technical Skills Section -->
+    <section class="section" id="honors">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Recognition &amp; Toolkit</span>
+          <h2 class="section-title">Honors, Certifications &amp; Technical Skills</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Honors Column -->
+          <div class="panel reveal">
+            <h3 class="panel-heading">Honors, Awards &amp; Certifications</h3>
+            <ul class="honors-list">
+              <li>
+                <div class="honor-year">2025</div>
+                <div>
+                  <strong>Exceptional Talents M.Sc. Admissions</strong>
+                  <p>Simultaneously admitted to Sharif University of Technology in both <em>Bioinformatics</em> and <em>Artificial Intelligence</em> (out of 1,500+ applicants), as well as Shahid Beheshti, Ferdowsi Mashhad, Mazandaran, and Guilan Universities.</p>
+                </div>
+              </li>
+              <li>
+                <div class="honor-year">Nov 2024</div>
+                <div>
+                  <strong>ICPC — Sharif University of Technology (Rank 15th)</strong>
+                  <p>Placed 15th in the International Collegiate Programming Contest across online and onsite rounds.</p>
+                </div>
+              </li>
+              <li>
+                <div class="honor-year">2023–2024</div>
+                <div>
+                  <strong>Harvard University CS50x &amp; CS50P</strong>
+                  <p>Completed <em>CS50x: Introduction to Computer Science</em> (Sep 2023) and <em>CS50P: Introduction to Programming with Python</em> (Mar 2024).</p>
+                </div>
+              </li>
+              <li>
+                <div class="honor-year">2016–2025</div>
+                <div>
+                  <strong>CompTIA Network+ &amp; Academic Community Leadership</strong>
+                  <p>CompTIA Network+ (Tehran Institute of Technology, Sep 2016); Active Member, Scientific Association of Computer Engineering at Golestan University (2022–2025).</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skills Column -->
+          <div class="panel reveal">
+            <h3 class="panel-heading">Technical Stack &amp; Languages</h3>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4>Programming Languages</h4>
+                <div class="skill-chips">
+                  <span>Python</span>
+                  <span>C++</span>
+                  <span>R</span>
+                  <span>C#</span>
+                  <span>SQL</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Deep Learning &amp; AI</h4>
+                <div class="skill-chips">
+                  <span>PyTorch</span>
+                  <span>TensorFlow / Keras</span>
+                  <span>MedSAM</span>
+                  <span>U-Net</span>
+                  <span>MobileNetV2</span>
+                  <span>Transformers</span>
+                  <span>Attention / CBAM</span>
+                  <span>Llama 3 / Ollama</span>
+                  <span>Document-Grounded QA</span>
+                  <span>n8n</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Bioinformatics &amp; Statistics</h4>
+                <div class="skill-chips">
+                  <span>scRNA-seq (Scanpy)</span>
+                  <span>PCA &amp; Variance Partitioning</span>
+                  <span>ANOVA (&eta;&sup2;)</span>
+                  <span>Linear Mixed-Effects Models</span>
+                  <span>dCor &amp; HSIC</span>
+                  <span>Cross-Batch Validation</span>
+                  <span>Scikit-learn</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Languages</h4>
+                <div class="skill-chips">
+                  <span>Persian (Native)</span>
+                  <span>English (B2 — Upper-Intermediate)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Academic References Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-main">
+            <span class="section-eyebrow">Get in Touch</span>
+            <h2 class="contact-title">Open to Ph.D. Opportunities &amp; Research Collaborations</h2>
+            <p class="contact-desc">
+              If you are looking for a Ph.D. candidate or research collaborator working at the intersection of
+              single-cell genomics, medical vision foundation models, and trustworthy AI for healthcare, I would be
+              delighted to connect.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:alireza.lashkarbolooki.99@sharif.edu" class="contact-item">
+                <span class="contact-label">Academic Email (Sharif)</span>
+                <span class="contact-value">alireza.lashkarbolooki.99@sharif.edu</span>
+              </a>
+
+              <a href="mailto:lashkaralireza@yahoo.com" class="contact-item">
+                <span class="contact-label">Personal Email</span>
+                <span class="contact-value">lashkaralireza@yahoo.com</span>
+              </a>
+
+              <a href="https://github.com/AlirezaLashkar" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/AlirezaLashkar</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/alireza-lashkarbolooki" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/alireza-lashkarbolooki</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="references-box" aria-label="Academic References">
+            <h3>Academic References</h3>
+            <p class="references-note">Contact details &amp; recommendation letters available upon request.</p>
+            <ul class="ref-list">
+              <li>
+                <strong>Dr. Somayyeh Koohi</strong>
+                <span>Associate Professor, Dept. of Computer Engineering · Sharif University of Technology</span>
+              </li>
+              <li>
+                <strong>Dr. Fatemeh Bagheri</strong>
+                <span>Postdoctoral Fellow, Saint Mary&rsquo;s University, Canada · Assistant Professor (on leave), Golestan University</span>
+              </li>
+              <li>
+                <strong>Dr. Majid Ziaratban</strong>
+                <span>Research Visitor, Saint Mary&rsquo;s University, Canada · Assistant Professor, Golestan University</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Alireza Lashkarbolooki · Sharif University of Technology, Tehran, Iran</p>
+      <p class="footer-links">
+        <a href="mailto:alireza.lashkarbolooki.99@sharif.edu">Email</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://github.com/AlirezaLashkar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://www.linkedin.com/in/alireza-lashkarbolooki" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="#about">Back to top &uarr;</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
